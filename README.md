@@ -46,6 +46,8 @@ Le pilotage a été validé sur simulateur. Faites les premiers essais hélices 
 - Variables : `MX_DATA_DIR` (dossier persistant hors du site), `MX_SECRET` (longue chaîne aléatoire, à conserver), `MX_SETUP_CODE` (code demandé à la création du compte administrateur)
 - HTTPS obligatoire pour la webcam et les empreintes
 - `PORT` est fourni par l'hébergeur
+- Plusieurs copies peuvent tourner sur le même dossier de données : une seule est principale, les autres relaient
+- Un hébergement mutualisé arrête l'application sans visite (5 minutes chez Hostinger) : les alertes s'interrompent alors. Pour une veille permanente, prévoyez un VPS ou une visite automatique de `/api/status`
 
 Open-Meteo est gratuit pour un usage non commercial : prenez une offre payante pour une exploitation commerciale.
 
