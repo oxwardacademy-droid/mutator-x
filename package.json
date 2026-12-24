@@ -1,0 +1,20 @@
+{
+  "name": "mutator-x",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "description": "Observation, cartographie, prospection, caméras et drones",
+  "license": "AGPL-3.0-only",
+  "author": "ON-PONY ManageCorp",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test test/unit.test.js test/app.test.js"
+  }
+}
